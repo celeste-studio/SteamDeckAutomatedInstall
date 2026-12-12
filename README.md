@@ -1,5 +1,16 @@
 # SteamDeckAutomatedInstall
 
+An automated setup script for installing Windows on the Steam Deck, with
+drivers, audio (EqualizerAPO), and controller support configured in one run.
+
+> **⚠️ Hardware scope:** This script was built and tested on the **launch
+> Steam Deck (LCD, 2022)**. It is **not tested on any other Steam Deck
+> hardware revisions** (e.g. the OLED model), and the driver and
+> configuration assumptions may not hold across generations. This project
+> is kept available as-is for launch Deck users and as a reference for
+> automated Windows-on-Steam-Deck setups. Issues and PRs are welcome, but
+> response times may be slow.
+
 ## Instructions for Install
 - Download ZIP package
 - Extract to a directory
